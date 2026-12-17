@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 268.78 288.56">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Degradado_sin_nombre_922-2);
+      }
+
+      .cls-2 {
+        fill: url(#Degradado_sin_nombre_922);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_922" data-name="Degradado sin nombre 922" x1="41.25" y1="250.9" x2="218.95" y2="-69.78" gradientTransform="translate(-.07 .06) rotate(-.03)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00b786"/>
+      <stop offset=".14" stop-color="#04aa96"/>
+      <stop offset=".73" stop-color="#137dd7"/>
+      <stop offset="1" stop-color="#1a6bf1"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_922-2" data-name="Degradado sin nombre 922" x1="99.59" y1="283.23" x2="277.29" y2="-37.46" xlink:href="#Degradado_sin_nombre_922"/>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <path class="cls-2" d="M89.46,51.38c-1.39-1.43-3.65-1.53-5.18-.25-14.56,12.19-22.91,24.02-27.71,32.06-18.41,30.88-12.61,53.19-30.87,84.76-8.11,14.02-17.58,24.02-24.47,30.34-1.59,1.46-1.66,3.94-.15,5.47l82.28,83.65c1.41,1.43,3.7,1.53,5.21.2,16.3-14.3,25.61-28.14,31.07-37.98,16.13-29.06,13.69-50.3,32.82-93.82,4.44-10.11,8.7-18.34,11.79-24.02.8-1.47.55-3.28-.62-4.48L89.46,51.38Z"/>
+      <path class="cls-1" d="M193.51,1.14c-1.39-1.43-3.65-1.53-5.18-.25-14.56,12.19-22.91,24.02-27.71,32.06-18.41,30.88-12.61,53.19-30.87,84.76-8.11,14.02-17.58,24.02-24.47,30.34-1.59,1.46-1.66,3.94-.15,5.47l82.28,83.65c1.41,1.43,3.7,1.53,5.21.2,16.3-14.3,25.61-28.14,31.07-37.98,16.13-29.06,13.69-50.3,32.82-93.82,4.44-10.11,8.7-18.34,11.79-24.02.8-1.47.55-3.28-.62-4.48L193.51,1.14Z"/>
+    </g>
+  </g>
+</svg>
